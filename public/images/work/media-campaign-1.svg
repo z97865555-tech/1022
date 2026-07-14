@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F6F3"/>
+  <rect x="80" y="80" width="640" height="440" stroke="#3D3D3D" stroke-width="1" fill="none" opacity="0.25"/>
+  <path d="M80 140 h640 M80 200 h640 M80 260 h640 M80 320 h640 M80 380 h640" stroke="#3D3D3D" stroke-width="0.8" opacity="0.15"/>
+  <path d="M200 80 v440 M400 80 v440 M600 80 v440" stroke="#3D3D3D" stroke-width="0.8" opacity="0.15"/>
+  <rect x="210" y="150" width="170" height="50" rx="2" stroke="#3D3D3D" stroke-width="1" fill="#3D3D3D" fill-opacity="0.06"/>
+  <rect x="410" y="210" width="170" height="50" rx="2" stroke="#3D3D3D" stroke-width="1" fill="#3D3D3D" fill-opacity="0.08"/>
+  <rect x="210" y="330" width="170" height="50" rx="2" stroke="#3D3D3D" stroke-width="1" fill="#3D3D3D" fill-opacity="0.06"/>
+  <text x="100" y="560" font-family="Georgia, serif" font-size="22" fill="#2C2C2C" opacity="0.5">Content Calendar</text>
+</svg>

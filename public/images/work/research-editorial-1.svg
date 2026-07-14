@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F6F3"/>
+  <rect x="60" y="50" width="680" height="500" stroke="#3D3D3D" stroke-width="1.2" fill="none" opacity="0.3"/>
+  <path d="M100 120 h200 M100 160 h320 M100 200 h280 M100 240 h340" stroke="#3D3D3D" stroke-width="1" opacity="0.25" stroke-linecap="round"/>
+  <rect x="480" y="120" width="220" height="140" stroke="#3D3D3D" stroke-width="1" fill="none" opacity="0.2"/>
+  <path d="M500 280 C540 240, 620 230, 680 260" stroke="#3D3D3D" stroke-width="1.2" opacity="0.35" stroke-linecap="round"/>
+  <text x="100" y="420" font-family="Georgia, serif" font-size="28" fill="#2C2C2C" opacity="0.6">Editorial Template</text>
+  <text x="100" y="460" font-family="sans-serif" font-size="14" fill="#6B6B6B">��ӄ � �B� � (<</text>
+</svg>

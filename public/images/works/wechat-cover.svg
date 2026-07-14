@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F6F3"/>
+  <rect x="64" y="48" width="672" height="504" stroke="#3D3D3D" stroke-width="1" opacity="0.18"/>
+  <path d="M96 160 h320 M96 210 h420 M96 260 h360" stroke="#3D3D3D" stroke-width="0.9" opacity="0.2" stroke-linecap="round"/>
+  <path d="M520 140 C580 120, 660 150, 700 220 C720 270, 690 340, 620 360" stroke="#3D3D3D" stroke-width="1.1" opacity="0.28" stroke-linecap="round"/>
+  <text x="96" y="420" font-family="Georgia, serif" font-size="30" fill="#2C2C2C" opacity="0.62">公众号与海报</text>
+  <text x="96" y="460" font-family="sans-serif" font-size="15" fill="#6B6B6B">cover image</text>
+</svg>

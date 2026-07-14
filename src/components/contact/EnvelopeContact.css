@@ -1,0 +1,219 @@
+.envelope-scene {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 520px;
+  perspective: 1200px;
+  cursor: default;
+  outline: none;
+}
+
+.envelope-tilt {
+  transform: rotateX(6deg) rotateY(-3deg);
+  transform-style: preserve-3d;
+}
+
+.envelope-body {
+  position: relative;
+  width: 440px;
+  height: 296px;
+  transform-style: preserve-3d;
+  overflow: visible;
+  filter: drop-shadow(0 14px 28px rgba(44, 44, 44, 0.08));
+}
+
+.paper-texture {
+  background-color: #f2ebe0;
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.55) 0%, transparent 42%),
+    radial-gradient(circle at 82% 78%, rgba(44, 44, 44, 0.025) 0%, transparent 38%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+.deckled {
+  clip-path: polygon(
+    0% 3%,
+    3% 0%,
+    97% 1%,
+    100% 4%,
+    99% 97%,
+    96% 100%,
+    4% 99%,
+    1% 95%
+  );
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(110, 100, 120, 0.12);
+  z-index: 1;
+}
+
+.envelope-letters {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  width: 324px;
+  height: 206px;
+  margin-left: -162px;
+  margin-top: -103px;
+  transform-style: preserve-3d;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.envelope-letters--open {
+  z-index: 30;
+  pointer-events: auto;
+}
+
+.envelope-letter {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 294px;
+  min-height: 178px;
+  margin-left: -147px;
+  margin-top: -89px;
+  padding: 26px 24px;
+  background-color: #faf6ef;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.65) 0%, transparent 48%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  border: 1px solid rgba(110, 100, 120, 0.1);
+  clip-path: polygon(
+    1% 2%,
+    4% 0%,
+    96% 1%,
+    99% 5%,
+    98% 96%,
+    95% 100%,
+    5% 98%,
+    0% 92%
+  );
+  box-shadow: 0 6px 18px rgba(44, 44, 44, 0.07);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.envelope-letter-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+  min-height: 110px;
+}
+
+.envelope-letter-line {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #3a3a3a;
+  letter-spacing: 0.01em;
+}
+
+.envelope-wing {
+  position: absolute;
+  bottom: 0;
+  width: 50%;
+  height: 196px;
+  z-index: 5;
+  overflow: hidden;
+  border: 1px solid rgba(110, 100, 120, 0.1);
+}
+
+.envelope-wing-left {
+  left: 0;
+  clip-path: polygon(0 0, 0 100%, 100% 100%);
+  border-right: none;
+}
+
+.envelope-wing-right {
+  right: 0;
+  clip-path: polygon(100% 0, 0 100%, 100% 100%);
+  border-left: none;
+}
+
+.envelope-pocket {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 192px;
+  border: 1px solid rgba(110, 100, 120, 0.1);
+  border-top: none;
+  z-index: 7;
+  overflow: hidden;
+}
+
+.envelope-pattern {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.92;
+}
+
+.envelope-pattern-flap {
+  opacity: 0.88;
+}
+
+.envelope-flap {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 159px;
+  transform-style: preserve-3d;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.envelope-flap--open {
+  z-index: 4;
+}
+
+.envelope-flap-face {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(0 0, 50% 100%, 100% 0);
+  border-bottom: 1px solid rgba(110, 100, 120, 0.1);
+  box-shadow: 0 8px 16px rgba(44, 44, 44, 0.05);
+  overflow: hidden;
+}
+
+@media (max-width: 640px) {
+  .envelope-body {
+    width: 320px;
+    height: 216px;
+  }
+
+  .envelope-letter {
+    width: 220px;
+    margin-left: -110px;
+    min-height: 140px;
+    padding: 20px 18px;
+  }
+
+  .envelope-letter-line {
+    font-size: 0.9rem;
+  }
+
+  .envelope-wing {
+    height: 142px;
+  }
+
+  .envelope-pocket {
+    height: 140px;
+  }
+
+  .envelope-flap {
+    height: 116px;
+  }
+}

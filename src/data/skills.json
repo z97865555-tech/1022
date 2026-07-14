@@ -1,0 +1,47 @@
+[
+  {
+    "id": "gemini",
+    "src": "/images/skills/01-gemini.png",
+    "alt": "Gemini"
+  },
+  {
+    "id": "cursor",
+    "src": "/images/skills/02-cursor.png",
+    "alt": "Cursor"
+  },
+  {
+    "id": "photoshop",
+    "src": "/images/skills/03-photoshop.png",
+    "alt": "Adobe Photoshop"
+  },
+  {
+    "id": "excel",
+    "src": "/images/skills/04-excel.png",
+    "alt": "Microsoft Excel"
+  },
+  {
+    "id": "canva",
+    "src": "/images/skills/05-canva.png",
+    "alt": "Canva"
+  },
+  {
+    "id": "chatgpt",
+    "src": "/images/skills/06-chatgpt.png",
+    "alt": "ChatGPT"
+  },
+  {
+    "id": "claude",
+    "src": "/images/skills/07-claude.png",
+    "alt": "Claude"
+  },
+  {
+    "id": "3dsmax",
+    "src": "/images/skills/08-3dsmax.png",
+    "alt": "3ds Max"
+  },
+  {
+    "id": "gemini-2",
+    "src": "/images/skills/09-gemini.png",
+    "alt": "Gemini"
+  }
+]

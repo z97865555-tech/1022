@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "research-editorial",
+    "chapter": "01",
+    "title": "学术内容转化",
+    "prompt": "如何把省级社科课题的研究成果，转化为公众能读懂的科普内容？",
+    "year": "2025",
+    "role": "内容策略",
+    "thumbnail": "leaf",
+    "overview": "将学术研究转化为面向公众的叙事内容，在严谨与可读之间找到平衡。",
+    "context": "课题组积累了大量调研数据与访谈素材，但现有产出以论文为主，难以触达更广泛的读者群体。需要一套可复用的内容转化流程。",
+    "process": "梳理研究框架中的核心发现，提炼为三个叙事主线；结合设计背景搭建图文模板，规范标题层级、数据呈现与引用格式；协同课题组完成三轮内容审核，确保事实准确。",
+    "outcome": "完成 3 篇学术论文发表，同步产出 6 篇科普推文系列，平均阅读完成率提升 38%。内容模板被课题组沿用至后续课题。",
+    "images": [
+      {
+        "src": "/images/work/research-editorial-1.svg",
+        "alt": "内容模板结构示意",
+        "caption": "editorial-template.fig"
+      },
+      {
+        "src": "/images/work/research-editorial-2.svg",
+        "alt": "数据可视化页面",
+        "caption": "data-visualization.png"
+      }
+    ],
+    "deliverables": ["内容模板系统", "科普推文系列", "数据分析报告"]
+  },
+  {
+    "slug": "media-campaign",
+    "chapter": "02",
+    "title": "新媒体内容运营",
+    "prompt": "如何为高校研究机构策划一期有温度、有数据支撑的季节性内容传播？",
+    "year": "2024",
+    "role": "创意运营",
+    "thumbnail": "book",
+    "overview": "以数据驱动内容排期，用克制的视觉语言传递机构研究成果。",
+    "context": "机构希望提升冬季研究项目的公众认知，过往内容偏官方、互动率低。需要在保持学术可信度的同时，让内容更具亲和力。",
+    "process": "分析近两年传播数据，确定最佳发布窗口与内容格式偏好；与研究员协作，将复杂发现拆解为短叙事；配套线稿风格配图，统一视觉节奏。",
+    "outcome": "整体互动量为机构均值 3.2 倍，长篇图文成为年度最高分享内容，内容日历框架延续至下一季度。",
+    "images": [
+      {
+        "src": "/images/work/media-campaign-1.svg",
+        "alt": "内容日历规划",
+        "caption": "content-calendar.xlsx"
+      },
+      {
+        "src": "/images/work/media-campaign-2.svg",
+        "alt": "社交媒体图文排版",
+        "caption": "social-layout.png"
+      }
+    ],
+    "deliverables": ["内容日历", "配图系列", "传播数据复盘"]
+  },
+  {
+    "slug": "brand-content-system",
+    "chapter": "03",
+    "title": "品牌内容体系",
+    "prompt": "如何为设计工作室建立一套团队成员都能上手的内容规范？",
+    "year": "2024",
+    "role": "品牌与内容",
+    "thumbnail": "cup",
+    "overview": "从视觉语言出发，搭建工作室跨渠道的统一内容表达体系。",
+    "context": "工作室产品美学统一，但各渠道文案风格分散，新人上手成本高。客户希望在不改动品牌核心的前提下，提升内容产出的稳定性。",
+    "process": "审计现有触点，提炼语气关键词；制定标题句式、图文比例与手绘装饰元素库；编写一份可迭代的内容指南，附实例对照。",
+    "outcome": "团队内容制作周期缩短 50%，品牌认知调研中「克制、温暖」的标签提及率显著上升。",
+    "images": [
+      {
+        "src": "/images/work/brand-system-1.svg",
+        "alt": "品牌语气指南",
+        "caption": "tone-guide.pdf"
+      },
+      {
+        "src": "/images/work/brand-system-2.svg",
+        "alt": "跨渠道内容排版",
+        "caption": "channel-layouts.fig"
+      }
+    ],
+    "deliverables": ["内容指南", "装饰元素库", "渠道模板包"]
+  }
+]

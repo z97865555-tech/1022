@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F6F3"/>
+  <rect x="80" y="120" width="200" height="360" stroke="#3D3D3D" stroke-width="1" fill="none" opacity="0.2"/>
+  <rect x="300" y="120" width="200" height="360" stroke="#3D3D3D" stroke-width="1" fill="none" opacity="0.2"/>
+  <rect x="520" y="120" width="200" height="360" stroke="#3D3D3D" stroke-width="1" fill="none" opacity="0.2"/>
+  <path d="M110 200 h140 M110 260 h100 M330 200 h140 M330 260 h100 M550 200 h140 M550 260 h100" stroke="#3D3D3D" stroke-width="0.8" opacity="0.18" stroke-linecap="round"/>
+  <text x="80" y="100" font-family="sans-serif" font-size="12" fill="#6B6B6B" letter-spacing="2">WEB</text>
+  <text x="300" y="100" font-family="sans-serif" font-size="12" fill="#6B6B6B" letter-spacing="2">SOCIAL</text>
+  <text x="520" y="100" font-family="sans-serif" font-size="12" fill="#6B6B6B" letter-spacing="2">PRINT</text>
+  <text x="80" y="530" font-family="Georgia, serif" font-size="22" fill="#2C2C2C" opacity="0.5">Channel Layouts</text>
+</svg>
