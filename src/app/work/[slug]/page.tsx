@@ -26,10 +26,10 @@ export function generateMetadata({ params }: ProjectPageProps): Metadata {
   }
 
   return {
-    title: `${project.title} — Elanie Zhang`,
+    title: `${project.title} — Elaine Zhang`,
     description: project.overview,
     openGraph: {
-      title: `${project.title} — Elanie Zhang`,
+      title: `${project.title} — Elaine Zhang`,
       description: project.overview,
       type: "article",
     },

@@ -1,4 +1,4 @@
-# Elanie Zhang — Portfolio
+# Elaine Zhang — Portfolio
 
 Personal portfolio built with Next.js 14, TypeScript, Tailwind CSS, Framer Motion, and GSAP.
 

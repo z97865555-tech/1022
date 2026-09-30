@@ -26,10 +26,10 @@ export function generateMetadata({ params }: WorkPageProps): Metadata {
   const pageDescription = work.description || work.tagline;
 
   return {
-    title: `${pageTitle} — Elanie Zhang`,
+    title: `${pageTitle} — Elaine Zhang`,
     description: pageDescription,
     openGraph: {
-      title: `${pageTitle} — Elanie Zhang`,
+      title: `${pageTitle} — Elaine Zhang`,
       description: pageDescription,
       type: "article",
     },

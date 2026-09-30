@@ -15,7 +15,7 @@ export function WorksNav() {
           href="/"
           className="font-serif text-sm tracking-wide text-charcoal"
         >
-          Elanie
+          Elaine
         </AnimatedLink>
 
         <ul className="flex items-center gap-6 md:gap-8">

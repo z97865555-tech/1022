@@ -1,10 +1,10 @@
 import { AnimatedLink } from "@/components/AnimatedLink";
 
 const navItems = [
-  { label: "About me", href: "/#about-me" },
-  { label: "Work", href: "/#works" },
-  { label: "Skill", href: "/#skill" },
-  { label: "Contact", href: "/#contact" },
+  { label: "About me", href: "/classic#about-me" },
+  { label: "Work", href: "/works" },
+  { label: "Skill", href: "/classic#skill" },
+  { label: "Contact", href: "/classic#contact" },
 ];
 
 export function Navigation() {
@@ -15,7 +15,7 @@ export function Navigation() {
           href="/"
           className="font-serif text-sm tracking-wide text-charcoal"
         >
-          Elanie
+          Elaine
         </AnimatedLink>
 
         <ul className="flex items-center gap-8">

@@ -73,8 +73,8 @@ export function Hero() {
               }}
             >
               <Image
-                src="/images/hero/elanie-portrait.png"
-                alt="Elanie Zhang"
+                src="/images/hero/elaine-portrait.png"
+                alt="Elaine Zhang"
                 fill
                 sizes="(max-width: 768px) 200px, (max-width: 1024px) 230px, 260px"
                 className="object-cover object-center"
@@ -108,7 +108,7 @@ export function Hero() {
               />
               <TextType
                 as="span"
-                text="Elanie."
+                text="Elaine."
                 loop={false}
                 showCursor
                 cursorCharacter="|"

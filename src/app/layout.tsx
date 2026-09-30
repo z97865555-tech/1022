@@ -17,11 +17,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Elanie Zhang — Content Operations & Design",
+  title: "Elaine Zhang — Content Operations & Design",
   description:
     "Professional with a design background, skilled in translating academic research into data-driven and creative content operations.",
   openGraph: {
-    title: "Elanie Zhang — Content Operations & Design",
+    title: "Elaine Zhang — Content Operations & Design",
     description:
       "Professional with a design background, skilled in translating academic research into data-driven and creative content operations.",
     type: "website",
